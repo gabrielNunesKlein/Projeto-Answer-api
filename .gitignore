@@ -1,0 +1,77 @@
+# =====================
+# Go
+# =====================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Binaries
+/bin/
+/build/
+/dist/
+/tmp/
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Go test
+*.test
+coverage.out
+
+# =====================
+# Vendor (se usar)
+# =====================
+/vendor/
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# Logs
+# =====================
+*.log
+logs/
+*.pid
+
+# =====================
+# Docker
+# =====================
+docker-compose.override.yml
+
+# Docker volumes (se estiverem no repo)
+pgdata/
+data/
+volumes/
+
+# =====================
+# tern (migrations)
+# =====================
+tern.conf
+*.lock
+
+# =====================
+# IDE / Editor
+# =====================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# CI
+# =====================
+*.coverage
